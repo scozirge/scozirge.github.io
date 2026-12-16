@@ -132,10 +132,10 @@ function failed(error) {
   loading.innerHTML = '<button onclick="location.reload()">重新載入</button>'
 }
 createUnityInstance(canvas, {
-  dataUrl: 'Build/d8cab12c079adf35e699379a935ded57.data.unityweb',
+  dataUrl: 'Build/62ad95c1cfd97e326a0c50ddc9ec9604.data.unityweb',
   frameworkUrl: 'Build/186addf9a1bb8214a44f36217ece5557.framework.js.unityweb',
-  codeUrl: 'Build/a134a0e04f4f3310b6c69a4add90aa07.wasm.unityweb',
-  companyName: 'AThought', productName: 'Island Rally', productVersion: '1.4.11',
+  codeUrl: 'Build/364afe68abd7f3e86dd88c358bce55c0.wasm.unityweb',
+  companyName: 'AThought', productName: 'Island Rally', productVersion: '1.4.12',
   autoSyncPersistentDataPath: true,
   devicePixelRatio: Math.min(2, window.devicePixelRatio || 1)
 }, p => document.querySelector('#load progress').value = p).then(game => {
